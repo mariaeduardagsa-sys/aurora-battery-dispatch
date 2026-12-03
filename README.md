@@ -52,3 +52,9 @@ The dispatch CSV contains **336 half-hour records**. Positive net power means th
 - The battery can store up to 4 MWh and has 95% efficiency in each direction. It starts and ends the analysis period empty.
 - The solver knows the prices for the full period. The result is a historical benchmark under that assumption.
 - Trading profit is electricity sales revenue minus electricity purchase costs. Capital costs, fixed operating costs, and battery degradation are outside the calculation.
+
+## Video walkthrough
+
+[Watch the video on YouTube](https://youtu.be/l2vKttXAfwk)
+
+I explain how the battery trades across the two markets, run the Python model live, and use the exported CSV to walk through the battery’s decisions.
